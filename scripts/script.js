@@ -7,6 +7,17 @@ const SOUND_MODES = {
 };
 
 const SPECIAL_SOUND_CONFIG = {
+    penguins: {
+        mode: SOUND_MODES.randomClip,
+        directory: 'penguins',
+        files: [
+            'christmas-1.mp3',
+            'christmas-2.mp3',
+            'christmas-3.mp3',
+            'orig.mp3',
+            'ukr.mp3',
+        ],
+    },
     vanya: {
         mode: SOUND_MODES.randomClip,
         directory: 'vanya',
@@ -53,8 +64,10 @@ const SPECIAL_SOUND_CONFIG = {
 };
 
 const sounds = [
+    { label: 'Пееетрик', file: 'petryk.mp3' },
     { label: 'Хорошая работа Олег', file: 'good-work-oleg.wav' },
     { label: 'Vanya', file: 'vanya' },
+    { label: 'Los pinguinos', file: 'penguins' },
     { label: 'Minecraft Damage', file: 'minecraft-damage.mp3' },
     { label: 'Дааа, ебать его в рот', file: 'da-ebat-ego-v-rot-blia.mp3' },
     { label: 'Та пошел ты на хуй', file: 'da-poshiol-ty-nakhui.mp3' },
